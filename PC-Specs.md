@@ -1,0 +1,6 @@
+UserBenchmarks: 
+CPU: Intel Core i7-8550U - 73%
+SSD: Kbg30zmv256g TOSHIBA 256GB - 145.1%
+RAM: Micron 4ATF51264HZ-2G6E1 Adata AO1P24HC8T1-BPGS 12GB - 54.3%
+MBD: HP ENVY x360 Convertible 15m-cn0xxx
+
